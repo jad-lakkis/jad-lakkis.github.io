@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jad Al Lakkis | Computer Science &amp; Engineering</title>
+  <meta name="description" content="Computer Science and Engineering student at the American University of Beirut, working on reinforcement learning for video streaming and autonomous racing.">
+  <!-- Keeps the site out of search results. Delete the next line when you want Google to list it. -->
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jad Al Lakkis">
+  <meta property="og:description" content="Reinforcement learning for video streaming and autonomous racing.">
+  <meta property="og:url" content="https://jad-lakkis.github.io/">
+  <meta property="og:image" content="https://jad-lakkis.github.io/assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply a saved light/dark choice before the page is drawn.
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#main">Jad Al Lakkis</a>
+      <nav aria-label="Sections">
+        <a href="#publications">Publications</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme" class="theme" type="button" aria-label="Switch between light and dark">&#9680;</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="kicker">Computer Science &amp; Engineering · American University of Beirut</p>
+        <h1>Jad Al Lakkis</h1>
+        <div class="actions">
+          <a class="btn solid" href="https://github.com/jad-lakkis" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/jad-lakkis-b74098385/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="mailto:jad.allakkis@gmail.com">Email</a>
+        </div>
+      </div>
+      <img class="portrait" src="assets/photo.jpg" width="720" height="900" alt="Jad Al Lakkis standing on a terrace above a city">
+    </section>
+
+    <section id="publications" class="wrap">
+      <h2>Publications</h2>
+      <ol class="rows">
+        <li>
+          <span>Under review</span>
+          <div>
+            <strong>Accelerating Constrained PPO with Post-Decision States for UAV-Based 360° Video Streaming</strong>
+            <p><b>Jad Al Lakkis</b>, Nicholas Mastronarde, Jacob Chakareski</p>
+            <p>Submitted to the 2027 IEEE International Conference on Communications (ICC)</p>
+          </div>
+        </li>
+        <li>
+          <span>In preparation</span>
+          <div>
+            <strong>Personalized Race-Car Setup Optimization with Style-Constrained Reinforcement Learning</strong>
+            <p>Preparing a manuscript for submission to IC2AI 2027</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="research" class="wrap">
+      <h2>Research</h2>
+
+      <article class="item">
+        <figure class="visual">
+          <svg viewBox="0 0 320 240" role="img" aria-label="A 360 degree view split into 64 tiles: the predicted viewport is enhanced, plus a few extra tiles chosen by the agent">
+            <defs>
+              <pattern id="tiles" width="40" height="30" patternUnits="userSpaceOnUse">
+                <rect class="tile" x="2" y="2" width="36" height="26" rx="3"/>
+              </pattern>
+            </defs>
+            <rect width="320" height="240" fill="url(#tiles)"/>
+            <g class="view">
+              <rect x="122" y="62" width="36" height="26" rx="3"/><rect x="162" y="62" width="36" height="26" rx="3"/><rect x="202" y="62" width="36" height="26" rx="3"/>
+              <rect x="122" y="92" width="36" height="26" rx="3"/><rect x="162" y="92" width="36" height="26" rx="3"/><rect x="202" y="92" width="36" height="26" rx="3"/>
+              <rect x="122" y="122" width="36" height="26" rx="3"/><rect x="162" y="122" width="36" height="26" rx="3"/><rect x="202" y="122" width="36" height="26" rx="3"/>
+            </g>
+            <g class="extra">
+              <rect x="82" y="92" width="36" height="26" rx="3"/><rect x="82" y="122" width="36" height="26" rx="3"/><rect x="242" y="92" width="36" height="26" rx="3"/>
+              <rect x="162" y="152" width="36" height="26" rx="3"/><rect x="42" y="122" width="36" height="26" rx="3"/>
+            </g>
+          </svg>
+          <figcaption><span class="key view-key"></span>predicted view <span class="key extra-key"></span>extra tiles chosen by the agent</figcaption>
+        </figure>
+        <div>
+          <p class="when">Reinforcement Learning Research Assistant · New Jersey Institute of Technology (remote) · May 2026 – present</p>
+          <h3>Streaming 360° video from a drone</h3>
+          <p>A headset viewer only sees part of a 360° scene, and the wireless link cannot carry all of it in high quality. My agent decides, every second, which parts of the picture are worth improving without making the video stall.</p>
+          <ul>
+            <li>Built a constrained PPO framework with Lagrangian multipliers and a post-decision-state critic.</li>
+            <li>Met the stall and tile limits with 2.85× fewer training decisions than standard PPO.</li>
+            <li>Improved viewport PSNR by 3.5–7.3 dB over reference methods, using recorded head movements.</li>
+          </ul>
+          <p class="pub">Paper submitted to IEEE ICC 2027, under review.</p>
+          <p class="tags"><span>Constrained RL</span><span>PPO</span><span>Wireless video</span><span>PyTorch</span></p>
+        </div>
+      </article>
+
+      <article class="item">
+        <figure class="visual">
+          <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of a race track with a driver's line and a faster line in the same style">
+            <path class="road" d="M40 180C30 120 60 60 110 55C150 50 150 100 190 100C230 100 230 40 268 50C300 60 295 120 270 150C245 182 200 160 170 190C140 218 55 225 40 180Z"/>
+            <path class="line-driver" d="M36 180C27 118 58 56 111 50C152 47 155 95 190 95C226 96 229 34 270 45C307 56 299 123 274 154C248 188 204 164 174 193C142 224 49 229 36 180Z"/>
+            <path class="line-agent" d="M44 179C36 124 63 66 109 60C145 56 148 106 191 105C236 104 234 47 266 55C293 64 290 117 266 147C241 176 197 155 167 186C139 212 60 220 44 179Z"/>
+            <circle class="car" cx="266" cy="147" r="6"/>
+          </svg>
+          <figcaption><span class="key dash-key"></span>driver's lap <span class="key view-key"></span>faster lap, same style</figcaption>
+        </figure>
+        <div>
+          <p class="when">Autonomous Racing Research Assistant · American University of Beirut · August 2026 – present</p>
+          <h3>Driver-specific coaching and car setup</h3>
+          <p>The best car setup depends on who is driving. We train an agent to lap faster than a specific driver while still using their style and staying within human limits. Its lap coaches the driver, and the car setup is then tuned to fit them, so the engineer gets settings for this particular driver.</p>
+          <ul>
+            <li>Style-constrained SAC drivers, plus a PPO agent that tunes the car setup.</li>
+            <li>Simulated on a replica of the Ferrari SF70H (2017 Formula 1 car) from Assetto Corsa, a high-fidelity racing simulator.</li>
+          </ul>
+          <p class="pub">Preparing a manuscript for submission to IC2AI 2027.</p>
+          <p class="tags"><span>Soft Actor-Critic</span><span>PPO</span><span>Vehicle dynamics</span><span>Simulation</span></p>
+        </div>
+      </article>
+
+      <article class="item">
+        <figure class="visual bars">
+          <p class="bars-title">Macro-AUPRC, RNN, 3.5-second windows</p>
+          <div class="bar"><span>Weighted cross-entropy</span><i style="--v:.86"></i><b>0.86</b></div>
+          <div class="bar best"><span>SOAP</span><i style="--v:.95"></i><b>0.95</b></div>
+        </figure>
+        <div>
+          <p class="when">Machine Learning Research Assistant · American University of Beirut · January – May 2026</p>
+          <h3>Detecting how people travel from cellular signals</h3>
+          <p>Can we tell whether someone is walking, on a bus, in a car or on a train without using GPS? I used only cellular measurements: the strength and quality of the signal the phone receives. Some travel modes are rare in the data, so plain accuracy is misleading. I optimized the precision–recall curve directly and kept the input window short enough for low-delay use.</p>
+          <ul>
+            <li>Compared RNNs, GRUs and LSTMs on 3.5, 10 and 67-second windows.</li>
+            <li>Used Stochastic Optimization of Average Precision (SOAP) against cross-entropy and focal loss.</li>
+          </ul>
+          <p class="tags"><span>LibAUC</span><span>Sequence models</span><span>Class imbalance</span></p>
+          <p class="links"><a href="https://github.com/jad-lakkis/Research-TMD-AUPRC-optimization" target="_blank" rel="noopener">Code on GitHub →</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Projects</h2>
+
+      <article class="feature">
+        <a id="video" class="video" href="https://youtu.be/T6dY71bDE_s" target="_blank" rel="noopener" data-id="T6dY71bDE_s">
+          <img src="assets/lap.jpg" width="1280" height="720" alt="Video: the agent driving the Bahrain International Circuit in TrackMania" loading="lazy">
+          <span class="play" aria-hidden="true"></span>
+        </a>
+        <div>
+          <p class="when">January – August 2026 · with Ibrahim Khaled</p>
+          <h3>Fastest-lap optimization in TrackMania</h3>
+          <p>A reinforcement learning agent that beat the gold-medal record on the Bahrain International Circuit. It builds on the open-source Linesight agent and can be shaped toward a particular driver's habits, such as how hard they brake and how much risk they take.</p>
+          <ul>
+            <li>Dockerized service that extracts a driver's profile automatically.</li>
+            <li>Experiments trained on cloud-hosted RTX 4090 GPUs.</li>
+          </ul>
+          <p class="links">
+            <a href="https://youtu.be/T6dY71bDE_s" target="_blank" rel="noopener">Watch on YouTube →</a>
+            <a href="https://github.com/jad-lakkis/RacerHelper-DriverConditionedRL" target="_blank" rel="noopener">Code on GitHub →</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section id="teaching" class="wrap">
+      <h2>Teaching</h2>
+      <ol class="rows">
+        <li>
+          <span>Sep 2026 – present</span>
+          <div>
+            <strong>Teaching Assistant, Introduction to Machine Learning (EECE 490)</strong>
+            <p>American University of Beirut</p>          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="education" class="wrap">
+      <h2>Education</h2>
+      <ol class="rows">
+        <li>
+          <span>Aug 2024 – May 2028</span>
+          <div>
+            <strong>B.E. in Computer Science and Engineering</strong>
+            <p>American University of Beirut</p>
+            <p>Dean’s Honor List: Spring 2024–25, and Fall, Spring and Summer 2025–26</p>
+            <p class="tags"><span>Data Structures and Algorithms</span><span>Design and Analysis of Algorithms</span><span>Object-Oriented Programming</span><span>Computer Networks and Services</span><span>Theory of Computation</span><span>Software Engineering</span><span>Machine Learning</span></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="skills" class="wrap">
+      <h2>Skills</h2>
+      <ol class="rows">
+        <li><span>Languages</span><div><p class="tags"><span>Python</span><span>C++</span><span>Java</span></p></div></li>
+        <li><span>ML and RL</span><div><p class="tags"><span>PyTorch</span><span>Stable-Baselines3</span><span>Gymnasium</span><span>LibAUC</span><span>scikit-learn</span><span>TensorBoard</span></p></div></li>
+        <li><span>Simulators</span><div><p class="tags"><span>Assetto Corsa</span><span>Open-Car-Dynamics</span><span>TrackMania (TMInterface)</span></p></div></li>
+        <li><span>Tools and platforms</span><div><p class="tags"><span>Git</span><span>Docker</span><span>Linux (Ubuntu)</span><span>FastAPI</span><span>RunPod</span><span>Vast.ai</span><span>Google Cloud Platform</span><span>LaTeX</span></p></div></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2>Get in touch</h2>
+      <p>Happy to talk about reinforcement learning, racing, or any of the work above.</p>
+      <div class="actions">
+        <a class="btn solid" href="mailto:jad.allakkis@gmail.com">jad.allakkis@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/jad-lakkis-b74098385/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/jad-lakkis" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© 2026 Jad Al Lakkis</footer>
+  <script src="script.js"></script>
+</body>
+</html>
